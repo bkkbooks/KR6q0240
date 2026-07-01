@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0240/j/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鶴山禪師執帚集
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J40/J40nB497.xml
+    old_id: J40nB497
+hash: sha256:856b4155a62bf8e8fedbc6f92b704377e376f010ec183cbebc176117e7217e77
